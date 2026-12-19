@@ -79,3 +79,10 @@ article{padding:10px 10px 24px}article p{font-size:16px}
 footer{flex-wrap:wrap;font-size:12px}
 }
 #work{counter-reset:category}
+.plant{grid-column:1/-1}
+.story small,.story output,.story legend{font-size:13px;color:#bfcade}
+.story fieldset{border:0;padding:0;margin:16px 0 0;min-width:0}
+.story button{font:inherit;font-size:14px;padding:9px 12px;border:1px solid #536359;background:none;border-radius:20px;color:inherit;cursor:pointer;margin:7px 0}
+.story button[aria-pressed=true]{background:#bedacc;color:#142f4c}
+.story output{display:block}
+@media(min-width:781px){.plant{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;padding-bottom:16px}.plant .print{margin:0}.story{padding:12px 0}}

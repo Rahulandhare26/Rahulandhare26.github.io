@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rahul Andhare — Software developer</title>
 <meta name="description" content="Rahul Andhare’s projects in software, web development, IoT and data analytics.">
-<link rel="icon" href="fields.svg"><link rel="stylesheet" href="style.css?v=3">
+<link rel="icon" href="fields.svg"><link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header><a href="#top" class="brand" aria-label="Rahul Andhare home">ra<span>.</span></a><nav><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/Rahulandhare26">GitHub ↗</a></nav></header>
@@ -18,7 +18,7 @@
 <figure><img src="fields.svg" alt="An illustrated village among fields at sunset"><span aria-hidden="true">✦</span></figure>
 </section>
 <section id="work">
-<div class="section"><h2>Selected work</h2><span class="mono">08 projects</span></div>
+<div class="section"><h2>Selected work</h2><span class="mono">09 projects</span></div>
 <nav class="index" aria-label="Project categories">
 <a href="#software">Software &amp; Web</a>
 <a href="#iot">IoT</a>
@@ -35,6 +35,35 @@
 <article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#eabab4" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-6 200 115)"><rect x="83" y="37" width="234" height="156" fill="#fffbed"/><circle cx="241" cy="87" r="23" stroke="none" fill="#ea6535"/><path d="M84 166l82-86 63 67 34-29 54 59v16H84Z" fill="#79ae9f"/></g><path d="M253 156l74-97 14 11-74 97-22 6Z" fill="#ffcc78"/></svg><span class="mono">Creative tools</span><h4>AI Magine Board</h4><p>I wanted to sketch an idea and try a text prompt without leaving the drawing board. I connected a React canvas to a FastAPI backend that generates images and keeps them in a gallery.</p><small>React / FastAPI / Stable Diffusion</small><a class="source" href="https://github.com/Rahulandhare26/Ai-Magine-Board">GitHub overview ↗</a></article>
 </div></section>
 <section id="iot" class="group"><h3>IoT Based Projects</h3><div class="grid">
+<article class="plant">
+<svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#bedacc" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="200" cy="118" r="99" fill="#f9edcf" stroke="none"/>
+<path d="M64 203h272M200 128V62"/>
+<path d="M200 87Q203 29 272 32Q270 90 200 87Z" fill="#649d79"/>
+<path d="M200 100Q191 49 132 56Q140 107 200 100Z" fill="#90b465"/>
+<path d="M200 87l44-35M200 100l-42-27"/>
+<path d="M128 113h144l-15 80q-2 10-12 10h-90q-10 0-12-10Z" fill="#eb8757"/>
+<rect x="120" y="107" width="160" height="19" rx="6" fill="#ffad73"/>
+<rect x="155" y="134" width="90" height="56" rx="9" fill="#142f4c"/>
+<g stroke="#b8ffdd" stroke-width="4">
+<path id="eyes" d="M177 156v6m46-6v6"/>
+<path id="mouth" d="M191 168q9 11 18 0"/>
+</g>
+<path d="M77 110v22m-11-11h22m217-52v16m-8-8h16" stroke="#fff9e7"/>
+</svg>
+<div class="story">
+<span class="mono">Plant care · Embedded systems</span>
+<h4>PlantFeel</h4>
+<p>What would a thirsty plant look like if it could make a face? I built an ESP32 monitor that reads soil moisture, light, temperature and humidity. A tiny OLED face changes expression right on the device, even without Wi-Fi.</p>
+<small>ESP32 / C++ / BH1750 / OLED</small>
+<fieldset hidden><legend>Try a sample reading</legend>
+<button type="button" aria-pressed="true">Happy</button>
+<button type="button" aria-pressed="false">Thirsty</button>
+<button type="button" aria-pressed="false">Sleepy</button>
+<output aria-live="polite">Soil moisture 50% · Light 1,200 lux</output>
+</fieldset>
+</div>
+</article>
 <article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#a4c6b6" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="72" y="51" width="256" height="128" rx="10" fill="#174957"/><rect x="90" y="69" width="162" height="92" fill="#cef2ba"/><text x="171" y="132" text-anchor="middle" font-family="monospace" font-size="52" fill="currentColor" stroke="none">10 s</text><circle cx="290" cy="115" r="21" fill="#f86538"/><path d="M99 53V28h115V0M136 180v25h102v25"/></svg><span class="mono">Vehicle safety · Prototype</span><h4>Accident Detection System</h4><p>A sudden tilt can trigger a false alarm. In this version, the driver has ten seconds to cancel with a button. If the countdown finishes, the device attempts to send an emergency contact an SMS with GPS coordinates.</p><small>Arduino / MPU-6050 / GPS / SIM800L / C++</small></article>
 <article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#c3d9e5" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 66l400 96M0 168L400 52M90 0l40 230M307 0l-40 230" stroke="#fffbed" stroke-width="12"/><path d="M64 106L126 32 302 46 353 156 206 206 70 179Z" stroke="#bb431f" stroke-dasharray="8 8" fill="#ffcf95" fill-opacity=".55"/><path d="M153 82l94 66m-94 0 94-66" stroke-width="12"/><circle cx="153" cy="82" r="25"/><circle cx="247" cy="82" r="25"/><circle cx="153" cy="148" r="25"/><circle cx="247" cy="148" r="25"/><rect x="183" y="92" width="34" height="46" rx="12" fill="#fffbed"/></svg><span class="mono">Flight boundaries</span><h4>Drone Safety System</h4><p>How can a drone tell when it’s leaving the area set for a flight? My project uses geofencing to compare the drone’s position with a virtual boundary around the flight area.</p><small>IoT / Geofencing</small></article>
 </div></section>
@@ -51,6 +80,20 @@
 </main>
 <footer>Rahul Andhare &nbsp; / &nbsp; <a href="https://github.com/Rahulandhare26/Rahulandhare26.github.io">Portfolio source ↗</a> <a href="#top">Back to top ↑</a></footer>
 <script>
+const samples = [
+  ['M177 156v6m46-6v6','M191 168q9 11 18 0','Soil moisture 50% · Light 1,200 lux'],
+  ['M171 158l11-4m36 0 11 4','M191 175q9-11 18 0','Soil moisture 15% · Light 1,200 lux'],
+  ['M171 158q6 6 12 0m34 0q6 6 12 0','M196 171h8','Soil moisture 50% · Light 100 lux']
+];
+const buttons = document.querySelectorAll('.plant button');
+buttons.forEach((button, index) => button.addEventListener('click', () => {
+  const [eyes, mouth, reading] = samples[index];
+  document.getElementById('eyes').setAttribute('d', eyes);
+  document.getElementById('mouth').setAttribute('d', mouth);
+  document.querySelector('.plant output').textContent = reading;
+  buttons.forEach(item => item.setAttribute('aria-pressed', item === button));
+}));
+document.querySelector('.plant fieldset').hidden = false;
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 if (!motion.matches && 'IntersectionObserver' in window) {
   const reveal = new IntersectionObserver(entries => {
