@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rahul Andhare — Software developer</title>
-<meta name="description" content="A small collection of my work, from a Marathi and English Gram Panchayat website to forecasting the lunch rush with Python.">
+<meta name="description" content="Rahul Andhare’s projects in software, web development, IoT and data analytics.">
 <link rel="icon" href="fields.svg"><link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,31 +12,37 @@
 <section class="hero">
 <div><span class="kicker" lang="mr">नमस्कार</span> <span class="mono">/ Hello, I’m</span>
 <h1>Rahul<br><i>Andhare</i><span>.</span></h1>
-<p>I build software for everyday tasks. Lately, I’ve been thinking about village services and the lunch rush.</p>
+<p>I study IT in Mumbai. My projects usually start with a question from everyday life. One of them was as simple as “Can you wake me up at four?”</p>
 <a class="cta" href="#work">See my work <span>↓</span></a></div>
 <figure><img src="fields.svg" alt="An illustrated village among fields, beneath a vermilion sun"><figcaption>01 &nbsp; / &nbsp; Across the fields</figcaption></figure>
 </section>
 <section id="work">
-<div class="section"><h2>Selected work</h2><span class="mono">01 — 02</span></div>
+<div class="section"><h2>Selected work</h2><span class="mono">08 projects</span></div>
+<nav class="index" aria-label="Project categories">
+<a href="#software">Software and Web Based Projects</a>
+<a href="#iot">IoT Based Projects</a>
+<a href="#data">Data Analytics</a>
+</nav>
+<section id="software" class="group"><h3>Software and Web Based Projects</h3><div class="grid">
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#ffcd90" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><circle cx="200" cy="120" r="83" fill="#ed6937" stroke="none"/><path d="M55 164h290M85 180h230M125 196h150"/><rect x="146" y="23" width="108" height="184" rx="18" fill="#fffbed"/><path d="M190 35h20M190 194h20"/><text x="200" y="105" text-anchor="middle" stroke="none" fill="currentColor" font-family="Georgia" font-size="40">4:00</text><path d="M181 145q19 -16 38 0" stroke="#257468" stroke-width="12"/></svg><span class="mono">Android pilot · Ravion Technologies</span><h4>Daycall</h4><p>When I promise to wake someone up at 4 AM, I need an alarm too. I built Daycall so either person can suggest a time. Once both agree by SMS or in the app, the caller’s Android phone schedules the call using its own SIM.</p><small>Android / SMS / SIM</small><a class="source" href="https://github.com/Rahulandhare26/Daycall">GitHub code · Private, access required ↗</a></article>
 <article>
 <div class="print village"><div class="paper" lang="mr">
 <div class="crest">✺</div><b>पांगरटाटी ग्रामपंचायत</b><small>ता. पातूर &nbsp; • &nbsp; जि. अकोला</small>
 <div class="line"></div><div>ग्रामपंचायत सेवा</div><em>Village services</em></div></div>
-<div><span class="mono">01 &nbsp; / &nbsp; Web development</span><h3>Panagartati<br>Gram Panchayat</h3>
-<p>Imagine looking for a village form on your phone. Which language would you reach for first? I built this site with Marathi and English side by side in the code, so a resident can choose either one.</p>
-<p>One small detail I like is the Marathi link to skip straight to the content. Even the shortcuts should make sense in the language you chose.</p>
-<small>HTML &nbsp; / &nbsp; CSS &nbsp; / &nbsp; JavaScript</small>
-<a class="source" href="https://github.com/Rahulandhare26/Panagartati">Explore the website code ↗</a></div>
-</article>
+<span class="mono">Bilingual website</span><h4>Panagartati Gram Panchayat</h4><p>I built a village services site where residents can choose Marathi or English. One detail I like is the Marathi shortcut that takes you straight to the page content.</p><small>HTML / CSS / JavaScript</small><a class="source" href="https://github.com/Rahulandhare26/Panagartati">Explore the code ↗</a></article>
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#b5cad8" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="96" y="25" width="208" height="180" rx="10" fill="#fffbed"/><ellipse cx="200" cy="109" rx="56" ry="71"/><path d="M169 94h11m40 0h11m-31 5v23h-8m-7 20q15 8 30 0"/><circle cx="224" cy="95" r="36" fill="#f69239" stroke="none" opacity=".6"/><circle cx="224" cy="95" r="18" fill="#d93325" stroke="none" opacity=".7"/><path d="M73 115h254" stroke-dasharray="6 8"/></svg><span class="mono">Computer vision</span><h4>Deepfake Image &amp; Video Detection</h4><p>Which part of a face influenced the prediction? I trained a classifier on FaceForensics++ and added Grad-CAM heatmaps to the upload page so visitors can see which regions the model focused on.</p><small>Python / OpenCV / CNN / Flask</small></article>
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#eabab4" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-6 200 115)"><rect x="83" y="37" width="234" height="156" fill="#fffbed"/><circle cx="241" cy="87" r="23" stroke="none" fill="#ea6535"/><path d="M84 166l82-86 63 67 34-29 54 59v16H84Z" fill="#79ae9f"/></g><path d="M253 156l74-97 14 11-74 97-22 6Z" fill="#ffcc78"/></svg><span class="mono">Creative tools</span><h4>AI Magine Board</h4><p>I wanted to sketch an idea and try a text prompt without leaving the drawing board. I connected a React canvas to a FastAPI backend that generates images and keeps them in a gallery.</p><small>React / FastAPI / Stable Diffusion</small></article>
+</div></section>
+<section id="iot" class="group"><h3>IoT Based Projects</h3><div class="grid">
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#a4c6b6" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="72" y="51" width="256" height="128" rx="10" fill="#174957"/><rect x="90" y="69" width="162" height="92" fill="#cef2ba"/><text x="171" y="132" text-anchor="middle" font-family="monospace" font-size="52" fill="currentColor" stroke="none">10 s</text><circle cx="290" cy="115" r="21" fill="#f86538"/><path d="M99 53V28h115V0M136 180v25h102v25"/></svg><span class="mono">Vehicle safety · Prototype</span><h4>Accident Detection System</h4><p>A sudden tilt can trigger a false alarm. In this version, the driver has ten seconds to cancel with a button. If the countdown finishes, the device attempts to send an emergency contact an SMS with GPS coordinates.</p><small>Arduino / MPU-6050 / GPS / SIM800L / C++</small></article>
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#c3d9e5" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 66l400 96M0 168L400 52M90 0l40 230M307 0l-40 230" stroke="#fffbed" stroke-width="12"/><path d="M64 106L126 32 302 46 353 156 206 206 70 179Z" stroke="#bb431f" stroke-dasharray="8 8" fill="#ffcf95" fill-opacity=".55"/><path d="M153 82l94 66m-94 0 94-66" stroke-width="12"/><circle cx="153" cy="82" r="25"/><circle cx="247" cy="82" r="25"/><circle cx="153" cy="148" r="25"/><circle cx="247" cy="148" r="25"/><rect x="183" y="92" width="34" height="46" rx="12" fill="#fffbed"/></svg><span class="mono">Flight boundaries</span><h4>Drone Safety System</h4><p>How can a drone tell when it’s leaving the area set for a flight? My project uses geofencing to compare the drone’s position with a virtual boundary around the flight area.</p><small>IoT / Geofencing</small></article>
+</div></section>
+<section id="data" class="group"><h3>Data Analytics</h3><div class="grid">
 <article>
 <div class="print cafe"><div class="ticket"><div class="mono">KITCHEN &nbsp; / &nbsp; 07 DAYS</div><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="week">M T W T F S S</div><hr><strong>Lunch rush</strong><div class="mono">Illustrative data</div></div></div>
-<div><span class="mono">02 &nbsp; / &nbsp; Data analysis</span><h3>How much should<br>the kitchen prep?</h3>
-<p>A daily order total hides the busiest hour in the kitchen. I wanted to see when the queue might build up, and how that changes from one branch to another.</p>
-<p>I built a Streamlit dashboard to explore orders by branch, day and hour, then used past orders to forecast the next seven days.</p>
-<small>Python &nbsp; / &nbsp; SQLite &nbsp; / &nbsp; Streamlit &nbsp; / &nbsp; XGBoost</small>
-<a class="source" href="https://github.com/Rahulandhare26/Kanishka-Assignment">Explore the forecasting code ↗</a></div>
-</article>
-</section>
+<span class="mono">Cafeteria demand forecasting</span><h4>How much should the kitchen prep?</h4><p>A daily total hides the busiest hour in the kitchen. I built a dashboard to explore orders by branch, day and hour, then used past orders to forecast demand for the next seven days.</p><small>Python / SQLite / Streamlit / XGBoost</small><a class="source" href="https://github.com/Rahulandhare26/Kanishka-Assignment">Explore the code ↗</a></article>
+<article><svg class="print" viewBox="0 0 400 230" aria-hidden="true" style="background:#b0c3d4" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="68" y="29" width="264" height="172" rx="6" fill="#fffbed"/><path d="M69 61h262M97 45h48M212 92h90m-90 21h55m-55 21h79m-79 21h44"/><circle cx="143" cy="130" r="37" stroke="#69a195" stroke-width="20"/><path d="M143 93a37 37 0 0 1 37 37" stroke="#ed6835" stroke-width="20"/></svg><span class="mono">Training · Godrej Infotech</span><h4>Reporting Dashboards</h4><p>During my data analysis training, I practised turning raw tables into reports for simulated clients. I cleaned the data in Pandas, summarised it and plotted the results for the dashboard.</p><small>Pandas / NumPy / Matplotlib / Seaborn</small></article>
+</div></section></section>
 <section id="about"><div class="section"><h2>A little about me</h2></div>
 <p>I’m Rahul, a software developer working on web and mobile projects under <strong>Ravion Technologies</strong>. My favourite part of a project is handing someone the phone and watching where they tap first. That’s usually where I find out what I need to fix.</p>
 <p>Found something you’d change in one of my projects? I’d love to hear which step tripped you up.</p>
